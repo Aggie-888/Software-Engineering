@@ -1,0 +1,209 @@
+/* Navigation Menu */
+
+ body {
+     background-color: lightblue;
+     display: flex;
+     flex-direction: column;
+     min-height: 100vh;
+ }
+
+ h1 {
+     color: blue;
+     text-align: left;
+     font-size: 80px;
+ }
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: navy;
+}
+
+header .profile-header {
+    display: flex;
+    flex-direction: column;
+}
+
+.name {
+    font-size: 45px;
+    color: white;
+    font-weight: bold;
+}
+
+.role {
+    font-size: 20px;
+    color: lightgray;
+}
+
+.hero {
+    align-items: center;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin:0 auto;
+}
+
+.content {
+    flex: 1;
+    text-align: left;
+}
+
+.description {
+    text-align: left;
+    margin-bottom: 10px;
+    font-size: 25px;
+}
+
+.subtitle {
+    font-size: 30px;
+    color: black;
+    text-align: left;
+}
+
+p {
+    font-size: 16px;
+    color: black;
+}
+
+header h1 {
+    font-family: Times New Roman;
+    font-size: 60px;
+    font-style: italic;
+    text-align: center;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    gap: 30px;
+    display: flex;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: grey;
+}
+
+
+#profile-image {
+    border: 4px solid blue;
+    border-radius: 50%;
+    object-fit: cover;
+    width: 300px;
+    height: 300px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.project {
+    float: left;
+    width: 300px;
+    margin: 10px;
+    border: 1px solid black;
+    padding: 3px;
+}
+
+.profile {
+    display: flex;
+    margin: 30px 0;
+    gap: 40px;
+}
+
+.column {
+    flex: 1;
+    background-color: lightgray;
+    min-width: 250px;
+    flex-wrap: wrap;
+    margin: 40px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+.column:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.column p, ul, .column ol {
+    font-size: 22px;
+    
+}
+
+.column h2 {
+    color: navy;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: Courier New, monospace;
+    margin-bottom: 10px;
+}
+
+.skills {
+    background-color: lightgray;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    align-items: center;
+    margin:40px;
+    transition: all 0.3s ease;
+}
+
+.skills:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.skills h2 {
+    color: navy;
+    font-size: 50px;
+    font-weight: bold;
+    font-family: Courier New, monospace;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.skills table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+}
+
+footer {
+    background-color: navy;
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.social-links {
+    list-style: none;
+    display : flex;
+    justify-content: center;
+}
+
+.social-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    display:inline-flex;
+}
+
+.social-links a:hover {
+    color: grey;
+}
